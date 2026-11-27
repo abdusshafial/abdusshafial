@@ -1,8 +1,76 @@
 <h1 align="center">Hi 👋, I'm Shafial</h1>
 <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&&fontSize=52&fontColor=00FFFF&fontAlignY=35&animation=twinkling&desc=Computer%20Science%20Student%20%7C%20Python%20Enthusiast&descAlignY=60&descSize=18&descColor=FFFFFF" width="100%"/> </p> <p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=25&duration=2200&pause=700&color=00FFFF&center=true&vCenter=true&width=750&height=80&lines=⚡+Code.+Create.+Innovate.;🐍+Python+Enthusiast;💻+Computer+Science+Student;🚀+Aspiring+Software+Engineer;🧠+Problem+Solver;🔥+Always+Learning..." alt="Typing Animation"/> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=&bg_color=0d1117&color=00ffff&line=00ffff&point=ffffff&area=true&hide_border=true" width="95%"/> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer&animation=twinkling" width="100%"/> </p>
 # 💫 About Me:
-**Computer Science Student | Tech Enthusiast**<br><br>I am currently pursuing my degree in CSE at **Independent University, Bangladesh**. I love exploring how things work under the hood and building efficient software.<br><br>* 🏫 **Student:** Independent University, Bangladesh (IUB)<br>* 💻 **Major:** Computer Science and Engineering<br>* 🌱 **Learning:** Data Structures,Database Management, Algorithms<br>* 💬 **Ask me about:** python<br>* 📫 **Reach me:** abdusshafial@gmail.com
 
+<!-- PREMIUM ABOUT ME SECTION -->
+
+<h1 align="center">💫 About Me</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Tech+Enthusiast" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:6366F1,100:00D9FF&height=3" width="100%"/>
+
+<br>
+
+<table align="center">
+<tr>
+<td width="65%" valign="top">
+
+<h3>👨‍💻 Computer Science Student | Tech Enthusiast</h3>
+
+I am currently pursuing my degree in CSE at **Independent University, Bangladesh**. I love exploring how things work under the hood and building efficient software.
+
+<br>
+
+- 🏫 **Student:** Independent University, Bangladesh (IUB)
+
+- 💻 **Major:** Computer Science and Engineering
+
+- 🌱 **Learning:** Data Structures, Database Management, Algorithms
+
+- 💬 **Ask me about:** Python
+
+- 📫 **Reach me:** [abdusshafial@gmail.com](mailto:abdusshafial@gmail.com)
+
+</td>
+
+<td width="35%" align="center" valign="middle">
+
+<img src="./profile.jpg" width="280" alt="Profile Picture"/>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/Computer_Science-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
+  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00D9FF"/>
+
+  <img src="https://img.shields.io/badge/Data_Structures-0D1117?style=for-the-badge&logo=codementor&logoColor=00D9FF"/>
+
+  <img src="https://img.shields.io/badge/Database-0D1117?style=for-the-badge&logo=mysql&logoColor=00D9FF"/>
+
+  <img src="https://img.shields.io/badge/Algorithms-0D1117?style=for-the-badge&logo=leetcode&logoColor=00D9FF"/>
+
+  <a href="mailto:abdusshafial@gmail.com">
+    <img src="https://img.shields.io/badge/Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/>
+  </a>
+
+</div>
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:6366F1,100:00D9FF&height=3" width="100%"/>
+
+<!-- END ABOUT ME SECTION -->
 
 
 ## 🌐 Socials:
