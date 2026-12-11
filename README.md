@@ -4,105 +4,254 @@
 
 <!-- PREMIUM ABOUT ME SECTION -->
 
-<h1 align="center">💫 About Me</h1>
 
+<!-- ═══════════════ PROFILE HEADER ═══════════════ -->
 
-<!-- ================= ABOUT ME ================= -->
+<div align="center">
 
-<h2>
-  <img src="https://img.shields.io/badge/%3C%2F%3E-ABOUT%20ME-0D1117?style=for-the-badge&labelColor=0891B2" alt="About Me"/>
-</h2>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D16,50:15354D,100:080D16&height=180&text=ABDUS%20SHAFIAL&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=DESIGN%20%20%7C%20%20DEVELOP%20%20%7C%20%20INNOVATE&descSize=15&descAlignY=67"/>
 
-<h3>Computer Science Student | Tech Enthusiast</h3>
+<h3>Computer Science & Engineering Student</h3>
 
 <p>
-  I am currently pursuing my degree in CSE at
-  <b>Independent University, Bangladesh.</b>
-  I love exploring how things work under the hood
-  and building efficient software.
+CSE Undergraduate &nbsp; • &nbsp;
+AI Enthusiast &nbsp; • &nbsp;
+Developer
 </p>
+
+<img src="https://img.shields.io/badge/BASED_IN-BANGLADESH-15354D?style=flat-square&labelColor=080D16"/>
+
+<img src="https://img.shields.io/badge/UNIVERSITY-IUB-15354D?style=flat-square&labelColor=080D16"/>
+
+<img src="https://img.shields.io/badge/MINDSET-INNOVATION-15354D?style=flat-square&labelColor=080D16"/>
+
+</div>
+
+<br>
+
+<!-- ═══════════════ ABOUT ME ═══════════════ -->
+
+## ◈ Behind the Code
+
+I'm a **Computer Science and Engineering student** at
+**Independent University, Bangladesh**, passionate about
+turning ideas into meaningful digital solutions.
+
+My interests extend beyond writing code. I enjoy exploring
+artificial intelligence, software architecture, algorithms,
+and innovative technologies.
+
+I believe technology is not just about building software —
+it's about solving problems, creating opportunities,
+and making a meaningful impact.
 
 <br>
 
 <table>
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/EDUCATION-0D1117?style=for-the-badge&logo=googlescholar&logoColor=22D3EE"/>
-    </td>
-    <td>
-      Independent University, Bangladesh (IUB)
-    </td>
-  </tr>
+<tr>
+<td width="180"><b>Education</b></td>
+<td>Independent University, Bangladesh (IUB)</td>
+</tr>
 
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/MAJOR-0D1117?style=for-the-badge&logo=googlechrome&logoColor=22D3EE"/>
-    </td>
-    <td>
-      Computer Science and Engineering
-    </td>
-  </tr>
+<tr>
+<td><b>Discipline</b></td>
+<td>Computer Science and Engineering</td>
+</tr>
 
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/LEARNING-0D1117?style=for-the-badge&logo=bookstack&logoColor=22D3EE"/>
-    </td>
-    <td>
-      Data Structures, Database Management, Algorithms
-    </td>
-  </tr>
+<tr>
+<td><b>Based In</b></td>
+<td>Bangladesh</td>
+</tr>
 
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/ASK_ME_ABOUT-0D1117?style=for-the-badge&logo=python&logoColor=22D3EE"/>
-    </td>
-    <td>Python</td>
-  </tr>
+<tr>
+<td><b>Primary Interests</b></td>
+<td>Artificial Intelligence & Software Engineering</td>
+</tr>
 
-  <tr>
-    <td>
-      <img src="https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE"/>
-    </td>
-    <td>
-      <a href="mailto:abdusshafial@gmail.com">
-        abdusshafial@gmail.com
-      </a>
-    </td>
-  </tr>
+<tr>
+<td><b>Currently Learning</b></td>
+<td>Data Structures, Algorithms & Database Management</td>
+</tr>
+
+<tr>
+<td><b>Ask Me About</b></td>
+<td>Python, Programming & Problem Solving</td>
+</tr>
+
+<tr>
+<td><b>Personal Philosophy</b></td>
+<td>Continuous Learning, Innovation & Growth</td>
+</tr>
 </table>
 
 <br>
 
-<!-- ================= TECHNICAL FOCUS ================= -->
+<!-- ═══════════════ DEVELOPER DNA ═══════════════ -->
 
-<h3 align="center">TECHNICAL FOCUS</h3>
+## ◈ Developer DNA
 
-<p align="center">
+```json
+{
+  "name": "Abdus Shafial",
+  "role": "CSE Undergraduate",
+  "university": "Independent University, Bangladesh",
+  "interests": [
+    "Artificial Intelligence",
+    "Software Engineering",
+    "Full-Stack Development",
+    "Problem Solving",
+    "Research and Innovation"
+  ],
+  "exploring": [
+    "Intelligent Applications",
+    "System Architecture",
+    "Database Systems",
+    "Open Source Development"
+  ],
+  "mission": "Transform ideas into technology",
+  "mindset": "Learn. Build. Improve. Repeat."
+}
+```
 
-  <img src="https://img.shields.io/badge/PYTHON-0D1117?style=for-the-badge&logo=python&logoColor=22D3EE"/>
+<br>
 
-  <img src="https://img.shields.io/badge/DATA_STRUCTURES-0D1117?style=for-the-badge&logo=leetcode&logoColor=22D3EE"/>
+<!-- ═══════════════ TECH STACK ═══════════════ -->
 
-  <img src="https://img.shields.io/badge/DATABASE-0D1117?style=for-the-badge&logo=mysql&logoColor=22D3EE"/>
+## ◈ Technology & Development
 
-  <img src="https://img.shields.io/badge/ALGORITHMS-0D1117?style=for-the-badge&logo=thealgorithms&logoColor=22D3EE"/>
+<div align="center">
 
-  <a href="mailto:abdusshafial@gmail.com">
-    <img src="https://img.shields.io/badge/CONTACT_ME-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE"/>
-  </a>
+### Programming & Development
 
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,react&theme=dark"/>
+
+<br>
+
+### Database, Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea&theme=dark"/>
+
+<br><br>
+
+<a href="https://toph.co/">
+<img src="https://img.shields.io/badge/TOPH-COMPETITIVE_PROGRAMMING-168A45?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0D1117" alt="Toph"/>
+</a>
+
+</div>
+
+<br>
+
+<!-- ═══════════════ CORE INTERESTS ═══════════════ -->
+
+## ◈ Core Areas of Interest
+
+<table width="100%">
+<tr>
+
+<td align="center" width="50%">
+
+<img width="45" src="https://cdn.simpleicons.org/openai/38BDF8"/>
+
+<h3>Artificial Intelligence</h3>
+
+Intelligent Systems<br>
+AI Agents<br>
+AI-Powered Applications
+
+</td>
+
+<td align="center" width="50%">
+
+<img width="45" src="https://cdn.simpleicons.org/github/38BDF8"/>
+
+<h3>Software Engineering</h3>
+
+Object-Oriented Programming<br>
+System Design<br>
+Application Development
+
+</td>
+</tr>
+
+<tr>
+
+<td align="center">
+
+<img width="45" src="https://cdn.simpleicons.org/thealgorithms/38BDF8"/>
+
+<h3>Computer Science</h3>
+
+Data Structures<br>
+Algorithms<br>
+Computational Thinking
+
+</td>
+
+<td align="center">
+
+<img width="45" src="https://cdn.simpleicons.org/react/38BDF8"/>
+
+<h3>Web Development</h3>
+
+Frontend Development<br>
+Backend Fundamentals<br>
+Database Integration
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<!-- ═══════════════ CONNECT ═══════════════ -->
+
+## ◈ Let's Connect
+
+<div align="center">
+
+<p>
+Always interested in learning, collaboration,
+innovative ideas and meaningful conversations.
 </p>
+
+<a href="mailto:abdusshafial@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT_ME-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8"/>
+</a>
+
+</div>
+
+<br>
+
+<!-- ═══════════════ FOOTER ═══════════════ -->
 
 ---
 
-<p align="center">
-  <i>
-    Learn continuously. Build efficiently.
-    Grow consistently.
-  </i>
+<div align="center">
+
+<h2>Beyond the Syntax.</h2>
+
+<p>
+<i>
+Not just writing code — building ideas,
+solving problems, and engineering possibilities.
+</i>
 </p>
 
-<!-- ================= END ABOUT ME ================= -->
+<br>
+
+<b>
+DESIGN &nbsp; · &nbsp;
+DEVELOP &nbsp; · &nbsp;
+INNOVATE
+</b>
+
+<br><br>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D16,50:15354D,100:080D16&height=10&section=footer"/>
+
+</div>
+
+<!-- ═══════════════ END PROFILE ═══════════════ -->
 
 
 - 
