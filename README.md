@@ -1,35 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shafial</h1>
 <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&&fontSize=52&fontColor=00FFFF&fontAlignY=35&animation=twinkling&desc=Computer%20Science%20Student%20%7C%20Python%20Enthusiast&descAlignY=60&descSize=18&descColor=FFFFFF" width="100%"/> </p> <p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=25&duration=2200&pause=700&color=00FFFF&center=true&vCenter=true&width=750&height=80&lines=⚡+Code.+Create.+Innovate.;🐍+Python+Enthusiast;💻+Computer+Science+Student;🚀+Aspiring+Software+Engineer;🧠+Problem+Solver;🔥+Always+Learning..." alt="Typing Animation"/> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=&bg_color=0d1117&color=00ffff&line=00ffff&point=ffffff&area=true&hide_border=true" width="95%"/> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer&animation=twinkling" width="100%"/> </p>
-# 💫 About Me:
-
-
-<!-- ==================== HEADER ==================== -->
-
-<div align="center">
-
-<sub>H E L L O , &nbsp; I ' M</sub>
-
-<h1>Abdus Shafial</h1>
-
-<h3>Computer Science & Engineering Student</h3>
-
-<p>
-Developer &nbsp; / &nbsp;
-Cybersecurity Enthusiast &nbsp; / &nbsp;
-Problem Solver
-</p>
-
-<img width="75%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=2"/>
-
-<br>
-
-<sub>BANGLADESH &nbsp; / &nbsp; IUB UNDERGRADUATE</sub>
-
-</div>
-
-<br>
-
-<!-- ==================== ABOUT ME ==================== -->
 
 ## About Me
 <!-- ==================== HEADER ==================== -->
