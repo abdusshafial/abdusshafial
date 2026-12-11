@@ -6,69 +6,108 @@
 
 <h1 align="center">💫 About Me</h1>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Tech+Enthusiast" />
+
+<!-- ================= ABOUT ME ================= -->
+
+<h2>
+  <img src="https://img.shields.io/badge/%3C%2F%3E-ABOUT%20ME-0D1117?style=for-the-badge&labelColor=0891B2" alt="About Me"/>
+</h2>
+
+<h3>Computer Science Student | Tech Enthusiast</h3>
+
+<p>
+  I am currently pursuing my degree in CSE at
+  <b>Independent University, Bangladesh.</b>
+  I love exploring how things work under the hood
+  and building efficient software.
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:6366F1,100:00D9FF&height=3" width="100%"/>
-
 <br>
 
-<table align="center">
-<tr>
-<td width="65%" valign="top">
+<table>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/EDUCATION-0D1117?style=for-the-badge&logo=googlescholar&logoColor=22D3EE"/>
+    </td>
+    <td>
+      Independent University, Bangladesh (IUB)
+    </td>
+  </tr>
 
-<h3>👨‍💻 Computer Science Student | Tech Enthusiast</h3>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/MAJOR-0D1117?style=for-the-badge&logo=googlechrome&logoColor=22D3EE"/>
+    </td>
+    <td>
+      Computer Science and Engineering
+    </td>
+  </tr>
 
-I am currently pursuing my degree in CSE at **Independent University, Bangladesh**. I love exploring how things work under the hood and building efficient software.
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/LEARNING-0D1117?style=for-the-badge&logo=bookstack&logoColor=22D3EE"/>
+    </td>
+    <td>
+      Data Structures, Database Management, Algorithms
+    </td>
+  </tr>
 
-<br>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/ASK_ME_ABOUT-0D1117?style=for-the-badge&logo=python&logoColor=22D3EE"/>
+    </td>
+    <td>Python</td>
+  </tr>
 
-- 🏫 **Student:** Independent University, Bangladesh (IUB)
-
-- 💻 **Major:** Computer Science and Engineering
-
-- 🌱 **Learning:** Data Structures, Database Management, Algorithms
-
-- 💬 **Ask me about:** Python
-
-- 📫 **Reach me:** [abdusshafial@gmail.com](mailto:abdusshafial@gmail.com)
-
-</td>
-
-<td width="35%" align="center" valign="middle">
-
-<img src="./profile.jpg" width="280" alt="Profile Picture"/>
-
-<br><br>
-
-<img src="https://img.shields.io/badge/Computer_Science-0D1117?style=for-the-badge&logo=github&logoColor=00D9FF"/>
-
-</td>
-</tr>
+  <tr>
+    <td>
+      <img src="https://img.shields.io/badge/CONTACT-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE"/>
+    </td>
+    <td>
+      <a href="mailto:abdusshafial@gmail.com">
+        abdusshafial@gmail.com
+      </a>
+    </td>
+  </tr>
 </table>
 
 <br>
 
-<div align="center">
+<!-- ================= TECHNICAL FOCUS ================= -->
 
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00D9FF"/>
+<h3 align="center">TECHNICAL FOCUS</h3>
 
-  <img src="https://img.shields.io/badge/Data_Structures-0D1117?style=for-the-badge&logo=codementor&logoColor=00D9FF"/>
+<p align="center">
 
-  <img src="https://img.shields.io/badge/Database-0D1117?style=for-the-badge&logo=mysql&logoColor=00D9FF"/>
+  <img src="https://img.shields.io/badge/PYTHON-0D1117?style=for-the-badge&logo=python&logoColor=22D3EE"/>
 
-  <img src="https://img.shields.io/badge/Algorithms-0D1117?style=for-the-badge&logo=leetcode&logoColor=00D9FF"/>
+  <img src="https://img.shields.io/badge/DATA_STRUCTURES-0D1117?style=for-the-badge&logo=leetcode&logoColor=22D3EE"/>
+
+  <img src="https://img.shields.io/badge/DATABASE-0D1117?style=for-the-badge&logo=mysql&logoColor=22D3EE"/>
+
+  <img src="https://img.shields.io/badge/ALGORITHMS-0D1117?style=for-the-badge&logo=thealgorithms&logoColor=22D3EE"/>
 
   <a href="mailto:abdusshafial@gmail.com">
-    <img src="https://img.shields.io/badge/Contact_Me-0D1117?style=for-the-badge&logo=gmail&logoColor=00D9FF"/>
+    <img src="https://img.shields.io/badge/CONTACT_ME-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE"/>
   </a>
 
-</div>
+</p>
 
-<br>
+---
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:00D9FF,50:6366F1,100:00D9FF&height=3" width="100%"/>
+<p align="center">
+  <i>
+    Learn continuously. Build efficiently.
+    Grow consistently.
+  </i>
+</p>
+
+<!-- ================= END ABOUT ME ================= -->
+
+
+- 
+
+
 
 <!-- END ABOUT ME SECTION -->
 
