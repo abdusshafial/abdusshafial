@@ -32,48 +32,49 @@ Problem Solver
 <!-- ==================== ABOUT ME ==================== -->
 
 ## About Me
+<!-- ==================== HEADER ==================== -->
 
-I'm a **Computer Science and Engineering student** at
-**Independent University, Bangladesh**, passionate about
-technology, cybersecurity, innovation and building
-meaningful digital solutions.
+<div align="center">
 
-> Driven by curiosity. Inspired by technology.
+<sub><code>[~/abdusshafial]$</code> &nbsp; H E L L O , &nbsp; I ' M</sub>
+
+# Abdus Shafial
+
+### Computer Science & Engineering Student
+
+`Developer` &nbsp;/&nbsp; `Cybersecurity Enthusiast` &nbsp;/&nbsp; `Problem Solver`
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=3&width=640" alt="Header Accent Line"/>
+
+<br>
+
+<sub>BANGLADESH &nbsp; / &nbsp; IUB UNDERGRADUATE</sub>
+
+</div>
+
+<br>
+
+<!-- ==================== ABOUT ME ==================== -->
+
+## About Me
+
+I'm a **Computer Science and Engineering student** at **Independent University, Bangladesh**, passionate about technology, cybersecurity, innovation and building meaningful digital solutions.
+
+> Driven by curiosity. Inspired by technology.  
 > Committed to continuous learning.
 
 <br>
 
-<table>
-<tr>
-<td>🎓 <b>Education</b></td>
-<td>Independent University, Bangladesh (IUB)</td>
-</tr>
-
-<tr>
-<td>🛡️ <b>Primary Focus</b></td>
-<td>Cybersecurity</td>
-</tr>
-
-<tr>
-<td>📚 <b>Currently Learning</b></td>
-<td>Data Structures, Algorithms & Database Management</td>
-</tr>
-
-<tr>
-<td>💻 <b>Ask Me About</b></td>
-<td>Python, Programming & Problem Solving</td>
-</tr>
-
-<tr>
-<td>🌐 <b>Location</b></td>
-<td>Bangladesh</td>
-</tr>
-
-<tr>
-<td>💡 <b>Philosophy</b></td>
-<td>Continuous Learning, Innovation & Growth</td>
-</tr>
-</table>
+| Profile Info | Details |
+| :--- | :--- |
+| 🎓 **Education** | Independent University, Bangladesh (IUB) |
+| 🛡️ **Primary Focus** | Cybersecurity |
+| 📚 **Currently Learning** | Data Structures, Algorithms & Database Management |
+| 💻 **Ask Me About** | Python, Programming & Problem Solving |
+| 🌐 **Location** | Bangladesh |
+| 💡 **Philosophy** | Continuous Learning, Innovation & Growth |
 
 <br>
 
@@ -81,14 +82,14 @@ meaningful digital solutions.
 
 ## Developer Identity
 
-```yaml
-name: Abdus Shafial
-role: CSE Undergraduate
-passion: Technology & Innovation
-focus: Cybersecurity
-mission: Transform ideas into technology
-mindset: Learn. Build. Improve. Repeat.
-```
+| Identity | Value |
+| :--- | :--- |
+| 👤 **Name** | Abdus Shafial |
+| 🎯 **Role** | CSE Undergraduate &nbsp; `Student` |
+| ✨ **Passion** | Technology & Innovation |
+| 🛡️ **Focus** | Cybersecurity |
+| 🚀 **Mission** | Transform ideas into technology |
+| 🔄 **Mindset** | Learn. Build. Improve. Repeat. |
 
 <br>
 
@@ -98,18 +99,20 @@ mindset: Learn. Build. Improve. Repeat.
 
 #### Languages & Technologies
 
-<img src="https://skillicons.dev/icons?i=python,java,html,css,js,react&theme=dark"/>
-
-<br>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,react&theme=dark&perline=6" alt="Languages & Technologies"/>
+</a>
 
 #### Tools & Platforms
 
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea&theme=dark"/>
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea&theme=dark&perline=5" alt="Tools & Platforms"/>
+</a>
 
 <br><br>
 
 <a href="https://toph.co/">
-<img src="https://img.shields.io/badge/TOPH-Competitive%20Programming-238636?style=flat-square&labelColor=161B22" alt="Toph"/>
+  <img src="https://img.shields.io/badge/TOPH-Competitive%20Programming-238636?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=161B22" alt="Toph"/>
 </a>
 
 <br><br>
@@ -118,53 +121,13 @@ mindset: Learn. Build. Improve. Repeat.
 
 ## Areas of Interest
 
-<table width="100%">
+| 🤖 Artificial Intelligence | 🛠️ Software Engineering |
+| :--- | :--- |
+| • AI Agents<br>• Intelligent Systems<br>• AI-Powered Applications | • Object-Oriented Programming<br>• System Design<br>• Application Development |
 
-<tr>
-<td width="50%">
-
-### Artificial Intelligence
-
-AI Agents<br>
-Intelligent Systems<br>
-AI-Powered Applications
-
-</td>
-
-<td width="50%">
-
-### Software Engineering
-
-Object-Oriented Programming<br>
-System Design<br>
-Application Development
-
-</td>
-</tr>
-
-<tr>
-<td>
-
-### Computer Science
-
-Data Structures<br>
-Algorithms<br>
-Computational Thinking
-
-</td>
-
-<td>
-
-### Web Development
-
-Frontend Development<br>
-Backend Fundamentals<br>
-Database Integration
-
-</td>
-</tr>
-
-</table>
+| 🧠 Computer Science | 🌐 Web Development |
+| :--- | :--- |
+| • Data Structures<br>• Algorithms<br>• Computational Thinking | • Frontend Development<br>• Backend Fundamentals<br>• Database Integration |
 
 <br>
 
@@ -174,8 +137,10 @@ Database Integration
 
 Open to learning, collaboration and innovative ideas.
 
+<br>
+
 <a href="mailto:abdusshafial@gmail.com">
-<img src="https://img.shields.io/badge/abdusshafial%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=58A6FF"/>
+  <img src="https://img.shields.io/badge/abdusshafial%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=58A6FF" alt="Email"/>
 </a>
 
 <br><br>
@@ -186,24 +151,17 @@ Open to learning, collaboration and innovative ideas.
 
 <div align="center">
 
-<h2>Beyond the Syntax.</h2>
+## Beyond the Syntax.
 
-<p>
-<i>
-Not just writing code — building ideas,
-solving problems, and engineering possibilities.
-</i>
-</p>
-
-<img width="50%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=2"/>
+*Not just writing code — building ideas, solving problems, and engineering possibilities.*
 
 <br>
 
-<sub>
-D E S I G N &nbsp; · &nbsp;
-D E V E L O P &nbsp; · &nbsp;
-I N N O V A T E
-</sub>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=3&width=420" alt="Signature Divider"/>
+
+<br>
+
+<sub>D E S I G N &nbsp; · &nbsp; D E V E L O P &nbsp; · &nbsp; I N N O V A T E</sub>
 
 </div>
 
@@ -211,149 +169,6 @@ I N N O V A T E
 
 
 
-
- 
-
-<!-- ═══════════════ TECH STACK ═══════════════ -->
-
-## ◈ Technology & Development
-
-<div align="center">
-
-### Programming & Development
-
-<img src="https://skillicons.dev/icons?i=python,java,html,css,js,react&theme=dark"/>
-
-<br>
-
-### Database, Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea&theme=dark"/>
-
-<br><br>
-
-<a href="https://toph.co/">
-<img src="https://img.shields.io/badge/TOPH-COMPETITIVE_PROGRAMMING-168A45?style=for-the-badge&logo=codeforces&logoColor=white&labelColor=0D1117" alt="Toph"/>
-</a>
-
-</div>
-
-<br>
-
-<!-- ═══════════════ CORE INTERESTS ═══════════════ -->
-
-## ◈ Core Areas of Interest
-
-<table width="100%">
-<tr>
-
-<td align="center" width="50%">
-
-<img width="45" src="https://cdn.simpleicons.org/openai/38BDF8"/>
-
-<h3>Artificial Intelligence</h3>
-
-Intelligent Systems<br>
-AI Agents<br>
-AI-Powered Applications
-
-</td>
-
-<td align="center" width="50%">
-
-<img width="45" src="https://cdn.simpleicons.org/github/38BDF8"/>
-
-<h3>Software Engineering</h3>
-
-Object-Oriented Programming<br>
-System Design<br>
-Application Development
-
-</td>
-</tr>
-
-<tr>
-
-<td align="center">
-
-<img width="45" src="https://cdn.simpleicons.org/thealgorithms/38BDF8"/>
-
-<h3>Computer Science</h3>
-
-Data Structures<br>
-Algorithms<br>
-Computational Thinking
-
-</td>
-
-<td align="center">
-
-<img width="45" src="https://cdn.simpleicons.org/react/38BDF8"/>
-
-<h3>Web Development</h3>
-
-Frontend Development<br>
-Backend Fundamentals<br>
-Database Integration
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<!-- ═══════════════ CONNECT ═══════════════ -->
-
-## ◈ Let's Connect
-
-<div align="center">
-
-<p>
-Always interested in learning, collaboration,
-innovative ideas and meaningful conversations.
-</p>
-
-<a href="mailto:abdusshafial@gmail.com">
-<img src="https://img.shields.io/badge/CONTACT_ME-0D1117?style=for-the-badge&logo=gmail&logoColor=38BDF8"/>
-</a>
-
-</div>
-
-<br>
-
-<!-- ═══════════════ FOOTER ═══════════════ -->
-
----
-
-<div align="center">
-
-<h2>Beyond the Syntax.</h2>
-
-<p>
-<i>
-Not just writing code — building ideas,
-solving problems, and engineering possibilities.
-</i>
-</p>
-
-<br>
-
-<b>
-DESIGN &nbsp; · &nbsp;
-DEVELOP &nbsp; · &nbsp;
-INNOVATE
-</b>
-
-<br><br>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D16,50:15354D,100:080D16&height=10&section=footer"/>
-
-</div>
-
-<!-- ═══════════════ END PROFILE ═══════════════ -->
-
-
-- 
 
 
 
