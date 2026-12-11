@@ -2,118 +2,217 @@
 <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&&fontSize=52&fontColor=00FFFF&fontAlignY=35&animation=twinkling&desc=Computer%20Science%20Student%20%7C%20Python%20Enthusiast&descAlignY=60&descSize=18&descColor=FFFFFF" width="100%"/> </p> <p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=25&duration=2200&pause=700&color=00FFFF&center=true&vCenter=true&width=750&height=80&lines=⚡+Code.+Create.+Innovate.;🐍+Python+Enthusiast;💻+Computer+Science+Student;🚀+Aspiring+Software+Engineer;🧠+Problem+Solver;🔥+Always+Learning..." alt="Typing Animation"/> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=&bg_color=0d1117&color=00ffff&line=00ffff&point=ffffff&area=true&hide_border=true" width="95%"/> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer&animation=twinkling" width="100%"/> </p>
 # 💫 About Me:
 
-<!-- PREMIUM ABOUT ME SECTION -->
 
-
-<!-- ═══════════════ PROFILE HEADER ═══════════════ -->
+<!-- ==================== HEADER ==================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D16,50:15354D,100:080D16&height=180&text=ABDUS%20SHAFIAL&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=DESIGN%20%20%7C%20%20DEVELOP%20%20%7C%20%20INNOVATE&descSize=15&descAlignY=67"/>
+<sub>H E L L O , &nbsp; I ' M</sub>
+
+<h1>Abdus Shafial</h1>
 
 <h3>Computer Science & Engineering Student</h3>
 
 <p>
-CSE Undergraduate &nbsp; • &nbsp;
-AI Enthusiast &nbsp; • &nbsp;
-Developer
+Developer &nbsp; / &nbsp;
+Cybersecurity Enthusiast &nbsp; / &nbsp;
+Problem Solver
 </p>
 
-<img src="https://img.shields.io/badge/BASED_IN-BANGLADESH-15354D?style=flat-square&labelColor=080D16"/>
+<img width="75%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=2"/>
 
-<img src="https://img.shields.io/badge/UNIVERSITY-IUB-15354D?style=flat-square&labelColor=080D16"/>
+<br>
 
-<img src="https://img.shields.io/badge/MINDSET-INNOVATION-15354D?style=flat-square&labelColor=080D16"/>
+<sub>BANGLADESH &nbsp; / &nbsp; IUB UNDERGRADUATE</sub>
 
 </div>
 
 <br>
 
-<!-- ═══════════════ ABOUT ME ═══════════════ -->
+<!-- ==================== ABOUT ME ==================== -->
 
-## ◈ Behind the Code
+## About Me
 
 I'm a **Computer Science and Engineering student** at
 **Independent University, Bangladesh**, passionate about
-turning ideas into meaningful digital solutions.
+technology, cybersecurity, innovation and building
+meaningful digital solutions.
 
-My interests extend beyond writing code. I enjoy exploring
-artificial intelligence, software architecture, algorithms,
-and innovative technologies.
-
-I believe technology is not just about building software —
-it's about solving problems, creating opportunities,
-and making a meaningful impact.
+> Driven by curiosity. Inspired by technology.
+> Committed to continuous learning.
 
 <br>
 
 <table>
 <tr>
-<td width="180"><b>Education</b></td>
+<td>🎓 <b>Education</b></td>
 <td>Independent University, Bangladesh (IUB)</td>
 </tr>
 
 <tr>
-<td><b>Discipline</b></td>
-<td>Computer Science and Engineering</td>
+<td>🛡️ <b>Primary Focus</b></td>
+<td>Cybersecurity</td>
 </tr>
 
 <tr>
-<td><b>Based In</b></td>
-<td>Bangladesh</td>
-</tr>
-
-<tr>
-<td><b>Primary Interests</b></td>
-<td>Artificial Intelligence & Software Engineering</td>
-</tr>
-
-<tr>
-<td><b>Currently Learning</b></td>
+<td>📚 <b>Currently Learning</b></td>
 <td>Data Structures, Algorithms & Database Management</td>
 </tr>
 
 <tr>
-<td><b>Ask Me About</b></td>
+<td>💻 <b>Ask Me About</b></td>
 <td>Python, Programming & Problem Solving</td>
 </tr>
 
 <tr>
-<td><b>Personal Philosophy</b></td>
+<td>🌐 <b>Location</b></td>
+<td>Bangladesh</td>
+</tr>
+
+<tr>
+<td>💡 <b>Philosophy</b></td>
 <td>Continuous Learning, Innovation & Growth</td>
 </tr>
 </table>
 
 <br>
 
-<!-- ═══════════════ DEVELOPER DNA ═══════════════ -->
+<!-- ==================== DEVELOPER IDENTITY ==================== -->
 
-## ◈ Developer DNA
+## Developer Identity
 
-```json
-{
-  "name": "Abdus Shafial",
-  "role": "CSE Undergraduate",
-  "university": "Independent University, Bangladesh",
-  "interests": [
-    "Artificial Intelligence",
-    "Software Engineering",
-    "Full-Stack Development",
-    "Problem Solving",
-    "Research and Innovation"
-  ],
-  "exploring": [
-    "Intelligent Applications",
-    "System Architecture",
-    "Database Systems",
-    "Open Source Development"
-  ],
-  "mission": "Transform ideas into technology",
-  "mindset": "Learn. Build. Improve. Repeat."
-}
+```yaml
+name: Abdus Shafial
+role: CSE Undergraduate
+passion: Technology & Innovation
+focus: Cybersecurity
+mission: Transform ideas into technology
+mindset: Learn. Build. Improve. Repeat.
 ```
 
 <br>
+
+<!-- ==================== TECHNICAL ARSENAL ==================== -->
+
+## Technical Arsenal
+
+#### Languages & Technologies
+
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js,react&theme=dark"/>
+
+<br>
+
+#### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea&theme=dark"/>
+
+<br><br>
+
+<a href="https://toph.co/">
+<img src="https://img.shields.io/badge/TOPH-Competitive%20Programming-238636?style=flat-square&labelColor=161B22" alt="Toph"/>
+</a>
+
+<br><br>
+
+<!-- ==================== AREAS OF INTEREST ==================== -->
+
+## Areas of Interest
+
+<table width="100%">
+
+<tr>
+<td width="50%">
+
+### Artificial Intelligence
+
+AI Agents<br>
+Intelligent Systems<br>
+AI-Powered Applications
+
+</td>
+
+<td width="50%">
+
+### Software Engineering
+
+Object-Oriented Programming<br>
+System Design<br>
+Application Development
+
+</td>
+</tr>
+
+<tr>
+<td>
+
+### Computer Science
+
+Data Structures<br>
+Algorithms<br>
+Computational Thinking
+
+</td>
+
+<td>
+
+### Web Development
+
+Frontend Development<br>
+Backend Fundamentals<br>
+Database Integration
+
+</td>
+</tr>
+
+</table>
+
+<br>
+
+<!-- ==================== CONTACT ==================== -->
+
+## Let's Connect
+
+Open to learning, collaboration and innovative ideas.
+
+<a href="mailto:abdusshafial@gmail.com">
+<img src="https://img.shields.io/badge/abdusshafial%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=58A6FF"/>
+</a>
+
+<br><br>
+
+<!-- ==================== SIGNATURE ==================== -->
+
+---
+
+<div align="center">
+
+<h2>Beyond the Syntax.</h2>
+
+<p>
+<i>
+Not just writing code — building ideas,
+solving problems, and engineering possibilities.
+</i>
+</p>
+
+<img width="50%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:58A6FF,100:0D1117&height=2"/>
+
+<br>
+
+<sub>
+D E S I G N &nbsp; · &nbsp;
+D E V E L O P &nbsp; · &nbsp;
+I N N O V A T E
+</sub>
+
+</div>
+
+
+
+
+
+
+ 
 
 <!-- ═══════════════ TECH STACK ═══════════════ -->
 
