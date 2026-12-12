@@ -151,6 +151,26 @@ Open to learning, collaboration and innovative ideas.
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white)  ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=plastic&logo=cisco&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)![Algorithm](https://img.shields.io/badge/Algorithm-Data%20Structures-blueviolet?style=plastic)
 
+## 📊 GitHub Activity
+
+<div align="center">
+
+<img width="49%" src="./profile/stats.svg" alt="Morsalin's GitHub Stats"/>
+<img width="49%" src="./profile/top-langs.svg" alt="Morsalin's Top Languages"/>
+
+</div>
+
+<br>
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=smsmorsalin&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&hide_border=true" alt="Contribution Graph"/>
+
+</div>
+---
+<br>
+
+
 
 
 ![Code Time](https://img.shields.io/badge/Code%20Time-Tracking-blue?style=plastic&logo=clock&logoColor=white)
