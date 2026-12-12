@@ -151,6 +151,69 @@ Open to learning, collaboration and innovative ideas.
 # 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54)  ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white)  ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=plastic&logo=cisco&logoColor=black) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white)![Algorithm](https://img.shields.io/badge/Algorithm-Data%20Structures-blueviolet?style=plastic)
 
+📊 GitHub Activity
+<div align="center">
+
+  <!-- Animated Typing Header -->
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+abdusshafial;Building+clean+code+%26+useful+projects;Always+learning+new+technologies" alt="Typing SVG" />
+  </a>
+
+  <br/>
+
+  <!-- Badges -->
+  <a href="https://github.com/abdusshafial">
+    <img src="https://img.shields.io/badge/GitHub-abdusshafial-0f172a?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub Badge" />
+  </a>
+  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-10b981?style=for-the-badge" alt="Status Badge" />
+
+</div>
+
+<br/>
+
+## About Me
+
+* **Handle:** `@abdusshafial`
+* **Focus:** Software development, problem solving, and building practical projects
+* **Goal:** Writing clean, maintainable code and contributing to open-source or team projects
+
+---
+
+## Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=python,js,ts,html,css,react,nodejs,git,github,vscode,linux,docker&theme=dark&perline=6" alt="Tech Stack Icons" />
+</div>
+
+<br/>
+
+> **Tip:** `skillicons.dev` লিংকে `i=` এর ভেতরে আপনার ব্যবহৃত ভাষার নাম (যেমন `java,cpp,c,php,tailwind,nextjs,mysql,mongodb`) বসিয়ে নিজের মতো আইকন সাজিয়ে নিতে পারেন।
+
+---
+
+## GitHub Activity & Stats
+
+<div align="center">
+
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=abdusshafial&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=a855f7" alt="abdusshafial GitHub Stats" />
+  &nbsp;
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdusshafial&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8" alt="Top Languages" />
+
+  <br/><br/>
+
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdusshafial&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" alt="GitHub Streak" />
+
+  <br/><br/>
+
+  <img src="https://github-readme-activity-graph.vercel.app/api/qin?username=abdusshafial&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=a855f7&point=10b981" alt="Contribution Graph" />
+
+</div>
+
+---
+
+## Connect With Me
+
+* **GitHub:** [github.com/abdusshafial](https://github.com/abdusshafial)
 
 
 
