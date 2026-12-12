@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shafial</h1>
-<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&&fontSize=52&fontColor=00FFFF&fontAlignY=35&animation=twinkling&desc=Computer%20Science%20Student%20%7C%20Python%20Enthusiast&descAlignY=60&descSize=18&descColor=FFFFFF" width="100%"/> </p> <p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=25&duration=2200&pause=700&color=00FFFF&center=true&vCenter=true&width=750&height=80&lines=⚡+Code.+Create.+Innovate.;🐍+Python+Enthusiast;💻+Computer+Science+Student;🚀+Aspiring+Software+Engineer;🧠+Problem+Solver;🔥+Always+Learning..." alt="Typing Animation"/> </p> <p align="center"> <img src="https://github-readme-activity-graph.vercel.app/graph?username=&bg_color=0d1117&color=00ffff&line=00ffff&point=ffffff&area=true&hide_border=true" width="95%"/> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer&animation=twinkling" width="100%"/> </p>
+<p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=230&section=header&&fontSize=52&fontColor=00FFFF&fontAlignY=35&animation=twinkling&desc=Computer%20Science%20Student%20%7C%20Python%20Enthusiast&descAlignY=60&descSize=18&descColor=FFFFFF" width="100%"/> </p> <p align="center"> <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=25&duration=2200&pause=700&color=00FFFF&center=true&vCenter=true&width=750&height=80&lines=⚡+Code.+Create.+Innovate.;🐍+Python+Enthusiast;💻+Computer+Science+Student;🚀+Aspiring+Software+Engineer;🧠+Problem+Solver;🔥+Always+Learning..." alt="Typing Animation"/> </p> <p align="center"> <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abdusshafial&bg_color=0d1117&color=00ffff&line=00ffff&point=ffffff&area=true&hide_border=true" width="95%"/> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=100&section=footer&animation=twinkling" width="100%"/> </p>
 
 ## About Me
 <!-- ==================== HEADER ==================== -->
@@ -189,7 +189,7 @@ Open to learning, collaboration and innovative ideas.
   <h3>📅 Contribution Activity Graph &amp; Streak</h3>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdusshafial&theme=tokyonight&hide_border=false&border_color=334155&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" alt="GitHub Streak Stats" />
   <br/><br/>
-  <img src="https://github-readme-activity-graph.vercel.app/api/qin?username=abdusshafial&theme=tokyo-night&hide_border=false&border_color=334155&bg_color=0d1117&color=22c55e&line=38bdf8&point=a855f7&area=true&area_color=22c55e" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abdusshafial&theme=tokyo-night&hide_border=false&border_color=334155&bg_color=0d1117&color=22c55e&line=38bdf8&point=a855f7&area=true&area_color=22c55e" alt="Contribution Activity Graph" />
 </div>
 
 ## About Me
@@ -226,7 +226,7 @@ Open to learning, collaboration and innovative ideas.
 
   <br/><br/>
 
-  <img src="https://github-readme-activity-graph.vercel.app/api/qin?username=abdusshafial&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=a855f7&point=10b981" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=abdusshafial&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=38bdf8&line=a855f7&point=10b981" alt="Contribution Graph" />
 
 </div>
 
