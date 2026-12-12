@@ -154,22 +154,43 @@ Open to learning, collaboration and innovative ideas.
 📊 GitHub Activity
 <div align="center">
 
-  <!-- Animated Typing Header -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B%2C+I'm+abdusshafial;Building+clean+code+%26+useful+projects;Always+learning+new+technologies" alt="Typing SVG" />
-  </a>
-
-  <br/>
-
-  <!-- Badges -->
+  <!-- Top Links & Badges -->
   <a href="https://github.com/abdusshafial">
-    <img src="https://img.shields.io/badge/GitHub-abdusshafial-0f172a?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub Badge" />
+    <img src="https://img.shields.io/badge/github.com-abdusshafial-0d1117?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub Profile" />
   </a>
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-10b981?style=for-the-badge" alt="Status Badge" />
+  <img src="https://img.shields.io/badge/wakatime-156%20hrs%2024%20mins-0d1117?style=for-the-badge&logo=wakatime&logoColor=38bdf8&labelColor=161b22&color=0284c7" alt="WakaTime Badge" />
+  <img src="https://img.shields.io/badge/MODE-PRO%20%2F%20DEV-1e1b4b?style=for-the-badge&color=6d28d9" alt="Pro Dev Badge" />
+
+  <br/><br/>
+
+  <!-- Main Title -->
+  <h1>📊 GitHub Activity &amp; Insights</h1>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:38bdf8,50:6366f1,100:a855f7&height=4&section=header" width="100%" alt="Gradient Divider" />
 
 </div>
 
 <br/>
+
+<!-- Stats & Most Used Languages -->
+<div align="center">
+  <a href="https://github.com/abdusshafial">
+    <img height="185" src="https://github-readme-stats.vercel.app/api?username=abdusshafial&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=false&border_color=38bdf8&bg_color=0d1117&title_color=38bdf8&icon_color=a855f7&rank_icon=github" alt="abdusshafial's GitHub Stats" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/abdusshafial">
+    <img height="185" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdusshafial&layout=compact&langs_count=6&theme=tokyonight&hide_border=false&border_color=a855f7&bg_color=0d1117&title_color=f97316&text_color=e2e8f0" alt="Most Used Languages" />
+  </a>
+</div>
+
+<br/>
+
+<!-- Contribution Streak & Activity Graph -->
+<div align="center">
+  <h3>📅 Contribution Activity Graph &amp; Streak</h3>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=abdusshafial&theme=tokyonight&hide_border=false&border_color=334155&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" alt="GitHub Streak Stats" />
+  <br/><br/>
+  <img src="https://github-readme-activity-graph.vercel.app/api/qin?username=abdusshafial&theme=tokyo-night&hide_border=false&border_color=334155&bg_color=0d1117&color=22c55e&line=38bdf8&point=a855f7&area=true&area_color=22c55e" alt="Contribution Activity Graph" />
+</div>
 
 ## About Me
 
